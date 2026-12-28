@@ -6,15 +6,15 @@
     },
     "job-boards.greenhouse.io": {
       "http": 200,
-      "slugs": 9268
+      "slugs": 9283
     },
     "jobs.lever.co": {
-      "http": 0,
-      "slugs": 0
+      "http": 200,
+      "slugs": 943
     },
     "jobs.ashbyhq.com": {
       "http": 200,
-      "slugs": 7121
+      "slugs": 7149
     },
     "jobs.smartrecruiters.com": {
       "http": 200,
@@ -22,16 +22,16 @@
     }
   },
   "alive": {
-    "ashby": 2800,
-    "greenhouse": 2577,
-    "lever": 220,
-    "smartrecruiters": 123
+    "ashby": 2856,
+    "greenhouse": 2565,
+    "lever": 223,
+    "smartrecruiters": 122
   },
   "candidates": {
-    "ashby": 7154,
-    "greenhouse": 13655,
-    "smartrecruiters": 685,
-    "lever": 254
+    "ashby": 7182,
+    "greenhouse": 13667,
+    "lever": 979,
+    "smartrecruiters": 685
   },
   "seeds": 229
 }
